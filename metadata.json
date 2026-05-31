@@ -1,0 +1,6 @@
+{
+  "name": "Coloring Book Generator",
+  "description": "Generate beautiful, custom 5-page printable children's coloring books with personalized covers based on any theme and name.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;750;900&family=Quicksand:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fredoka", "Quicksand", sans-serif;
+  --font-sans: "Quicksand", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-50: #FFF9E6;
+  --color-brand-100: #FFEAA7;
+  --color-brand-200: #ffd85d;
+  --color-brand-300: #FF9F43;
+  --color-brand-400: #ff8512;
+  --color-brand-500: #FF6B6B;
+  --color-brand-600: #EE5253;
+  --color-brand-700: #d63031;
+  
+  --color-teal-brand: #4ECDC4;
+  --color-teal-dark: #36B4A8;
+  --color-orange-brand: #FF9F43;
+  --color-orange-dark: #E67E22;
+  --color-yellow-bg: #FFEAA7;
+  --color-purple-brand: #A29BFE;
+  --color-purple-dark: #6C5CE7;
+  --color-dark-text: #2D3436;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FFF9E6; /* warm sunny background */
+  color: #2D3436;
+}
+
+
